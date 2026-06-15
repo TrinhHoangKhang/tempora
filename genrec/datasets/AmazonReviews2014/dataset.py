@@ -28,7 +28,6 @@ class AmazonReviews2014(AbstractDataset):
 
     def _check_available_category(self):
         # Checks if the `self.category` is available in the dataset.
-        
         available_categories = [
             'Books',
             'Electronics',
